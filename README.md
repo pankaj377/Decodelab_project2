@@ -20,7 +20,7 @@ This project demonstrates responsive web design principles including **Flexbox**
 
 ## 🛠 Technologies Used
 
-* HTML5
+* HTML
 * CSS3
 * Flexbox
 * CSS Grid
