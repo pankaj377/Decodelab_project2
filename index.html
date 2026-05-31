@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project 2 - Responsive Web Layout</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="hero">
+    <nav class="navbar container">
+      <h1 class="logo">ResponsiveUI</h1>
+
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="hamburger">☰</label>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#concepts">Concepts</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h2>Project 2: Responsive Web Layout</h2>
+        <p>
+          Build modern responsive webpages that work perfectly across
+          mobile, tablet, and desktop devices.
+        </p>
+
+        <div class="hero-points">
+          <span>✔ Media Queries</span>
+          <span>✔ CSS Grid</span>
+          <span>✔ Flexbox</span>
+          <span>✔ Mobile First</span>
+        </div>
+
+        <button class="btn">Explore More</button>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop"
+          alt="Responsive Design"
+        />
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about-grid">
+      <div>
+        <h2>Content is Like Water</h2>
+        <p>
+          Responsive design allows content to flow naturally across
+          different screen sizes. A good layout adapts instead of breaking.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Why Responsive Design?</h3>
+        <ul>
+          <li>Better User Experience</li>
+          <li>Mobile Friendly</li>
+          <li>SEO Improvement</li>
+          <li>Cleaner UI Layout</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FEATURES -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Responsive Design Features</h2>
+        <p>Modern CSS techniques used in responsive websites.</p>
+      </div>
+
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <h3>Mobile First Strategy</h3>
+          <p>
+            Start designing for small screens first, then scale up for
+            tablets and desktops.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Flexbox Layout</h3>
+          <p>
+            Flexbox helps align items efficiently in rows or columns.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>CSS Grid</h3>
+          <p>
+            Grid provides two-dimensional layouts for complex webpage
+            structures.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Fluid Typography</h3>
+          <p>
+            Use clamp() and responsive units for scalable font sizes.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Media Queries</h3>
+          <p>
+            Adapt layouts according to different screen sizes.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Accessibility</h3>
+          <p>
+            Ensure readable content, zoom support, and accessible touch
+            targets.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONCEPTS -->
+  <section class="concepts section" id="concepts">
+    <div class="container">
+      <div class="section-title">
+        <h2>Core Responsive Concepts</h2>
+      </div>
+
+      <div class="concept-grid">
+
+        <div class="concept-box">
+          <h3>Viewport Meta Tag</h3>
+          <code>
+            &lt;meta name="viewport"
+            content="width=device-width, initial-scale=1.0"&gt;
+          </code>
+        </div>
+
+        <div class="concept-box">
+          <h3>Fluid Units</h3>
+          <p>Use %, rem, vw, vh instead of fixed pixels.</p>
+        </div>
+
+        <div class="concept-box">
+          <h3>Breakpoints</h3>
+          <p>Adjust layouts for tablets and desktops using media queries.</p>
+        </div>
+
+        <div class="concept-box">
+          <h3>Navigation</h3>
+          <p>Create mobile-friendly navigation menus.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- SHOWCASE -->
+  <section class="showcase section">
+    <div class="container showcase-grid">
+
+      <div class="showcase-text">
+        <h2>Grid + Flexbox Harmony</h2>
+        <p>
+          CSS Grid handles the main page structure while Flexbox manages
+          smaller UI components.
+        </p>
+
+        <button class="btn secondary-btn">Learn More</button>
+      </div>
+
+      <div class="showcase-cards">
+
+        <div class="mini-card">
+          <h3>Header</h3>
+          <p>Responsive navigation bar.</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Main Content</h3>
+          <p>Flexible content sections.</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Sidebar</h3>
+          <p>Adaptive side layout.</p>
+        </div>
+
+        <div class="mini-card">
+          <h3>Footer</h3>
+          <p>Clean footer with links.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CHECKLIST -->
+  <section class="checklist section">
+    <div class="container checklist-box">
+      <h2>Implementation Checklist</h2>
+
+      <div class="check-grid">
+        <div>✔ Viewport Meta Tag</div>
+        <div>✔ Mobile-First CSS</div>
+        <div>✔ Responsive Navigation</div>
+        <div>✔ Flexbox & Grid</div>
+        <div>✔ Fluid Typography</div>
+        <div>✔ Media Queries</div>
+        <div>✔ Accessibility</div>
+        <div>✔ Touch-Friendly Buttons</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <h3>Responsive Web Layout</h3>
+      <p>Designed using HTML5 & CSS3</p>
+      <p>© 2026 Project 2 - All Rights Reserved</p>
+    </div>
+  </footer>
+
+</body>
+</html>
